@@ -1,4 +1,4 @@
-```
+```xml
 
   <NPCCharacter id="sol001_0001"
                 default_group="Infantry"
